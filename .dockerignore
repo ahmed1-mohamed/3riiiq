@@ -1,0 +1,18 @@
+# Build context is the repository root; only backend/ and frontend/ sources are needed.
+**/node_modules
+**/.next
+**/dist
+**/dist-seed
+**/coverage
+backend/uploads
+backend/uploads-test
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env.example
+.git
+.claude
+docker-compose.yml
+docker
+README.md
+**/*.md

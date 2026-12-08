@@ -1,0 +1,685 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "story": "About",
+    "cart": "Cart",
+    "account": "Account",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "hoodies": "Hoodies",
+    "sweatpants": "Sweatpants",
+    "new": "New",
+    "contact": "Contact",
+    "menu": "Menu",
+    "lang": "العربية",
+    "theme": "Switch light / dark",
+    "language": "Switch language",
+    "admin": "Admin",
+    "home": "Home",
+    "wishlist": "Wishlist",
+    "search": "Search",
+    "collections": "Collections",
+    "categories": "Categories",
+    "allProducts": "All products",
+    "faq": "FAQ"
+  },
+  "home": {
+    "eyebrow": "Winter 2026 / Egyptian cotton",
+    "cta": "Shop the collection",
+    "all": "View all",
+    "p1t": "Egyptian cotton",
+    "p1d": "Our name comes from the Arabic word for deep-rooted. So does our cotton. Dense, soft, built for years.",
+    "p2t": "A warranty we mean",
+    "p2d": "If the stitching or fabric fails under normal wear, we replace it. No fine print games.",
+    "p3t": "One honest price",
+    "p3d": "No inflated tags, no fake sales. The price you see is the price, every day.",
+    "h1": "Premium Egyptian cotton clothing",
+    "pieces": "{n, plural, one {# style} other {# styles}}",
+    "b1t": "Cash on delivery",
+    "b1d": "Pay when it arrives",
+    "b2t": "Real warranty",
+    "b2d": "Stitching and fabric",
+    "b3t": "All of Egypt",
+    "b3d": "Priced by governorate",
+    "b4t": "One honest price",
+    "b4d": "No fake discounts",
+    "catEyebrow": "Shop by category",
+    "catTitle": "Find your fit",
+    "newEyebrow": "Just landed",
+    "newTitle": "New arrivals",
+    "seasonEyebrow": "Winter 2026",
+    "seasonTitle": "Built for the cold",
+    "seasonBody": "Three hoodie cuts, one standard: heavyweight knit, structured hood, finishing that holds its shape.",
+    "seasonCta": "Shop the season",
+    "setEyebrow": "Build your set",
+    "setTitle": "Top and bottom, your way",
+    "setBody": "Pick a hoodie and a pair of sweatpants, choose color and size, and add both in one tap.",
+    "colEyebrow": "Curated",
+    "colTitle": "Collections",
+    "colorEyebrow": "Shop by color",
+    "colorTitle": "Pick your shade",
+    "valueEyebrow": "1,300 EGP and under",
+    "valueTitle": "The everyday edit",
+    "warrantyEyebrow": "Our promise",
+    "warrantyTitle": "A warranty we mean",
+    "warrantyBody": "If the stitching or fabric fails under normal wear, we replace it.",
+    "warrantyCta": "How it works",
+    "shipEyebrow": "Delivery",
+    "shipTitle": "{n} governorates covered",
+    "shipPick": "Check your delivery fee",
+    "shipCta": "All delivery prices",
+    "followTitle": "Stay close",
+    "followBody": "New drops and restocks are announced on our social channels.",
+    "contact": "Contact us"
+  },
+  "shop": {
+    "title": "Shop",
+    "all": "All",
+    "hoodies": "Hoodies",
+    "sweatpants": "Sweatpants",
+    "sort": "Sort",
+    "newest": "Newest",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "empty": "Nothing here yet.",
+    "colors": "colors",
+    "from": "From",
+    "soldOut": "Sold out",
+    "intro": "Every piece, one honest price.",
+    "newTag": "New",
+    "lowStock": "Low stock",
+    "quickAdd": "Quick add",
+    "filters": "Filters",
+    "category": "Category",
+    "size": "Size",
+    "color": "Color",
+    "price": "Price (EGP)",
+    "min": "Minimum price",
+    "max": "Maximum price",
+    "go": "Go",
+    "inStockOnly": "In stock only",
+    "results": "{n, plural, one {# product} other {# products}}",
+    "clear": "Clear all",
+    "show": "Show {n}",
+    "to": "Up to",
+    "emptyTitle": "No matches",
+    "emptyBody": "Try removing a filter or searching for something else.",
+    "pagination": "Pages"
+  },
+  "product": {
+    "color": "Color",
+    "size": "Size",
+    "add": "Add to cart",
+    "added": "Added to cart",
+    "pickSize": "Select a size",
+    "soldOut": "Sold out",
+    "left": "Only {n} left",
+    "shipping": "Delivery across Egypt. Pay cash on delivery.",
+    "warranty": "Real warranty on stitching and fabric.",
+    "back": "Back to shop",
+    "photoAlt": "Photo",
+    "maxReached": "You have all available units in your cart",
+    "inStock": "In stock",
+    "less": "Decrease quantity",
+    "more": "Increase quantity",
+    "buyNow": "Buy now",
+    "cod": "Cash on delivery",
+    "warrantyShort": "Real warranty",
+    "delivery": "Delivery all over Egypt",
+    "specs": "Specifications",
+    "category": "Category",
+    "shippingTitle": "Delivery",
+    "pickGov": "Choose your governorate",
+    "fee": "Delivery fee",
+    "returnsTitle": "Warranty and returns",
+    "returnsLink": "Read the policy",
+    "reviews": "Reviews",
+    "noReviews": "Customer reviews are not open on this store yet.",
+    "zoom": "Enlarge image",
+    "illustration": "Illustration. Product photos coming soon.",
+    "recent": "Recently viewed",
+    "pairs": "Wear it with",
+    "related": "You may also like",
+    "viewAll": "View all",
+    "sku": "SKU"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "continue": "Continue shopping",
+    "subtotal": "Subtotal",
+    "shippingNote": "Delivery is calculated at checkout.",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "view": "View cart",
+    "emptyBody": "Add a piece you like and it will wait for you here.",
+    "unavailable": "No longer available. Remove it to continue.",
+    "maxQty": "Maximum available: {n}",
+    "less": "Decrease quantity",
+    "more": "Increase quantity",
+    "summary": "Order summary",
+    "items": "{n, plural, one {# item} other {# items}}",
+    "shipping": "Delivery",
+    "atCheckout": "Calculated at checkout",
+    "blocked": "Some items are unavailable. Remove them to check out.",
+    "codNote": "Pay in cash when your order arrives."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "contact": "Delivery details",
+    "name": "Full name",
+    "phone": "Mobile number",
+    "governorate": "Governorate",
+    "choose": "Choose governorate",
+    "city": "City / area",
+    "address": "Street address",
+    "notes": "Notes (optional)",
+    "payment": "Payment",
+    "cod": "Cash on delivery",
+    "codNote": "Pay the courier when your order arrives.",
+    "summary": "Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Delivery",
+    "total": "Total",
+    "place": "Place order",
+    "placing": "Placing order...",
+    "pickGov": "Pick a governorate to see the delivery fee.",
+    "customer": "Your account",
+    "saved": "Use a saved address",
+    "saveAddress": "Save this address on this device",
+    "editCart": "Edit cart",
+    "agree": "By ordering you accept our",
+    "terms": "terms",
+    "tooShort": "Enter at least {n} characters",
+    "badPhone": "Enter an Egyptian mobile number, e.g. 01012345678"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "phone": "Mobile (optional)",
+    "submitLogin": "Sign in",
+    "submitRegister": "Create account",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?",
+    "bad": "Wrong email or password.",
+    "passwordHint": "8 to 72 characters",
+    "passwordRequired": "Enter your password",
+    "nameError": "Enter your full name",
+    "emailError": "Enter a valid email address",
+    "phoneError": "Enter an Egyptian mobile number, e.g. 01012345678",
+    "taken": "This email is already registered. Sign in instead.",
+    "offline": "Something went wrong. Please try again.",
+    "busy": "One moment…",
+    "showPassword": "Show password",
+    "forgot": "Forgot your password?",
+    "expired": "Your session expired. Please sign in again.",
+    "sideTitle": "Your 3Riq account",
+    "side1": "Check out faster",
+    "side2": "Follow every order",
+    "side3": "Keep your cart across devices"
+  },
+  "orders": {
+    "title": "Your orders",
+    "none": "No orders yet.",
+    "order": "Order",
+    "status": "Status",
+    "total": "Total",
+    "cancel": "Cancel order",
+    "PENDING": "Pending",
+    "CONFIRMED": "Confirmed",
+    "SHIPPED": "Shipped",
+    "DELIVERED": "Delivered",
+    "CANCELLED": "Cancelled",
+    "pieces": "{n, plural, one {# item} other {# items}}",
+    "shop": "Go to shop",
+    "back": "Back to orders",
+    "subtotal": "Subtotal",
+    "shipping": "Delivery",
+    "deliverTo": "Delivery address",
+    "payment": "Payment",
+    "cod": "Cash on delivery",
+    "paid": "Paid",
+    "unpaid": "Not paid yet",
+    "refunded": "Refunded",
+    "cancelledNote": "This order was cancelled.",
+    "confirm": "Cancel this order?",
+    "yes": "Yes, cancel it",
+    "keep": "Keep order",
+    "cancelled": "Order cancelled",
+    "contactToChange": "To change a confirmed order, get in touch.",
+    "contact": "Contact us"
+  },
+  "success": {
+    "title": "Order placed.",
+    "body": "We will call you to confirm. Pay cash when it arrives.",
+    "number": "Order number",
+    "view": "Track this order",
+    "continue": "Continue shopping"
+  },
+  "story": {
+    "title": "Deep-rooted.",
+    "lead": "3Riq plays on عريق, the Arabic word for deep-rooted and distinguished. Egyptian cotton is where we start. A modern name is where we are going.",
+    "b1t": "The Modern Taurus",
+    "b1d": "Stubborn about quality. Bold without noise. We do not chase trends, we set the standard.",
+    "b2t": "Not the cheap alternative",
+    "b2d": "Global brands are the alternative to 3Riq. Premium quality, a real warranty, a fair price.",
+    "b3t": "Proudly Egyptian",
+    "b3d": "Made here, for men here. Never apologising for where we come from.",
+    "cta": "Shop the collection"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "ig": "Instagram",
+    "about": "Premium Egyptian cotton hoodies and sweatpants. Quality without the noise.",
+    "shop": "Shop",
+    "help": "Help",
+    "company": "3Riq",
+    "shipping": "Shipping & delivery",
+    "returns": "Returns & refunds",
+    "track": "Track an order",
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions",
+    "payments": "We accept",
+    "cod": "Cash on delivery"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Go to shop",
+    "body": "The page you are looking for is not here."
+  },
+  "error": {
+    "title": "Something went wrong",
+    "retry": "Try again",
+    "body": "Please try again. If it keeps happening, contact us."
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Questions about sizing, an order or a delivery? Write to us. We reply fast.",
+    "ig": "Instagram",
+    "wa": "WhatsApp",
+    "mail": "Email",
+    "hours": "Replies every day, 10am to 10pm Cairo time.",
+    "faqHint": "Many answers are already in our",
+    "faqLink": "FAQ."
+  },
+  "admin": {
+    "title": "Store admin",
+    "dashboard": "Overview",
+    "orders": "Orders",
+    "products": "Products",
+    "today": "Orders today",
+    "pending": "Waiting for confirmation",
+    "revenue": "Delivered revenue",
+    "active": "Active products",
+    "lowStock": "Low stock",
+    "lowNone": "Nothing is running low.",
+    "left": "left",
+    "recent": "Recent orders",
+    "noOrders": "No orders yet.",
+    "viewAll": "View all",
+    "wa": "WhatsApp messages",
+    "waNote": "Messages are only written here (nothing is sent) until WHATSAPP_MODE=cloud is set up in backend/.env.",
+    "waNone": "No messages yet.",
+    "waStatus": {
+      "LOGGED": "Logged only",
+      "SENT": "Sent",
+      "FAILED": "Failed",
+      "SKIPPED": "Skipped"
+    },
+    "all": "All",
+    "customer": "Customer",
+    "phone": "Phone",
+    "address": "Address",
+    "items": "Items",
+    "total": "Total",
+    "status": "Status",
+    "updated": "Updated",
+    "failed": "Something went wrong",
+    "newProduct": "New product",
+    "name": "Name",
+    "slug": "Slug (lowercase-with-dashes)",
+    "category": "Category",
+    "price": "Price (EGP)",
+    "descEn": "Description (English)",
+    "descAr": "Description (Arabic)",
+    "visible": "Visible in the store",
+    "save": "Save",
+    "create": "Create product",
+    "saved": "Saved",
+    "edit": "Edit",
+    "close": "Close",
+    "photos": "Photos",
+    "upload": "Upload photo",
+    "photoHint": "JPG, PNG or WebP, up to 5 MB. The first photo is the main one. Without photos the drawn garment shows.",
+    "makeMain": "Make main",
+    "remove": "Remove",
+    "variants": "Sizes and stock",
+    "size": "Size",
+    "color": "Color",
+    "stock": "Stock",
+    "hidden": "Hidden",
+    "sizesCsv": "Sizes (comma separated)",
+    "colorsCsv": "Colors (comma separated)",
+    "stockEach": "Starting stock for each",
+    "skuPrefix": "SKU prefix",
+    "optionsCount": "options"
+  },
+  "common": {
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "skip": "Skip to content",
+    "loadError": "We could not reach the store right now. Please try again in a moment.",
+    "offlineTitle": "Store unavailable",
+    "emptyCatalog": "New pieces are on the way.",
+    "breadcrumb": "Breadcrumb"
+  },
+  "categories": {
+    "hoodies": "Hoodies",
+    "sweatpants": "Sweatpants"
+  },
+  "announce": {
+    "cod": "Cash on delivery across Egypt",
+    "warranty": "Real warranty on stitching and fabric",
+    "delivery": "We deliver across Egypt",
+    "from": "Delivery from"
+  },
+  "hero": {
+    "all": "Shop all",
+    "s1": {
+      "eyebrow": "Winter 2026",
+      "title": "Heavy cotton season",
+      "body": "Dense Egyptian cotton hoodies and sweatpants, cut clean and made to outlast the winter.",
+      "cta": "Shop winter"
+    },
+    "s2": {
+      "eyebrow": "Earth tones",
+      "title": "Quiet color",
+      "body": "Sand and olive that go with everything you already own. No loud logos.",
+      "cta": "Shop earth tones"
+    },
+    "s3": {
+      "eyebrow": "The black edit",
+      "title": "Black, done properly",
+      "body": "The pieces you reach for first, in the color that never misses.",
+      "cta": "Shop black"
+    }
+  },
+  "set": {
+    "top": "Top",
+    "bottom": "Bottom",
+    "option": "Choose color and size",
+    "out": "sold out",
+    "total": "Set total",
+    "add": "Add both to cart",
+    "pick": "Choose color and size for both pieces."
+  },
+  "collections": {
+    "intro": "Edits put together from the pieces in store.",
+    "count": "{n, plural, one {# piece} other {# pieces}}",
+    "winter": {
+      "title": "Winter layers",
+      "body": "Every hoodie we make."
+    },
+    "black-edit": {
+      "title": "The black edit",
+      "body": "Everything available in black."
+    },
+    "earth-tones": {
+      "title": "Earth tones",
+      "body": "Sand and olive pieces."
+    },
+    "under-1300": {
+      "title": "Under 1,300",
+      "body": "Our most accessible prices."
+    }
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search by product name",
+    "none": "Nothing matches “{q}”.",
+    "all": "See all {n} results",
+    "popular": "Browse",
+    "everything": "Everything",
+    "resultsFor": "Results for “{q}”"
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "add": "Save to wishlist",
+    "remove": "Remove from wishlist",
+    "added": "Saved to your wishlist",
+    "removed": "Removed from your wishlist",
+    "emptyTitle": "Nothing saved yet",
+    "emptyBody": "Tap the heart on any piece to keep it here.",
+    "browse": "Browse the shop",
+    "deviceNote": "Your wishlist is saved on this device."
+  },
+  "forgot": {
+    "title": "Forgot your password?",
+    "body": "Online password reset is not available yet. Send us a message from your account email and we will help you get back in.",
+    "cta": "Contact us"
+  },
+  "account": {
+    "title": "My account",
+    "overview": "Overview",
+    "orders": "My orders",
+    "addresses": "Addresses",
+    "wishlist": "Wishlist",
+    "settings": "Settings",
+    "admin": "Store admin",
+    "logout": "Sign out",
+    "hello": "Hello, {name}",
+    "recent": "Recent orders",
+    "allOrders": "All {n} orders",
+    "noOrders": "No orders yet",
+    "start": "Start shopping"
+  },
+  "addresses": {
+    "title": "Addresses",
+    "deviceNote": "Addresses are saved on this device only and fill in checkout for you.",
+    "add": "Add address",
+    "edit": "Edit",
+    "remove": "Remove",
+    "save": "Save address",
+    "cancel": "Cancel",
+    "saved": "Address saved",
+    "none": "No saved addresses"
+  },
+  "settings": {
+    "title": "Account settings",
+    "profile": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Mobile",
+    "readOnly": "To change these details,",
+    "contact": "contact us",
+    "preferences": "Preferences",
+    "language": "Language",
+    "theme": "Light / dark",
+    "session": "This device"
+  },
+  "info": {
+    "more": "Still have a question?",
+    "governorate": "Governorate",
+    "fee": "Delivery fee",
+    "faq": {
+      "title": "FAQ",
+      "lead": "Quick answers about ordering from 3Riq.",
+      "blocks": [
+        {
+          "h": "How do I pay?",
+          "p": "Cash on delivery. You pay the courier when your order arrives."
+        },
+        {
+          "h": "Do I need an account?",
+          "p": "Yes. An account is needed to place an order and follow its status."
+        },
+        {
+          "h": "How much is delivery?",
+          "p": "It depends on your governorate. The exact fee is shown at checkout before you order."
+        },
+        {
+          "h": "Can I cancel my order?",
+          "p": "You can cancel from My orders while it is still pending. After it is confirmed, contact us."
+        },
+        {
+          "h": "How do I track my order?",
+          "p": "Open My orders. Each order shows whether it is pending, confirmed, shipped or delivered."
+        },
+        {
+          "h": "Is there a warranty?",
+          "p": "Yes. If stitching or fabric fails under normal wear, we replace the piece."
+        },
+        {
+          "h": "Do you have discount codes?",
+          "p": "No. We keep one honest price every day."
+        }
+      ]
+    },
+    "shipping": {
+      "title": "Shipping & delivery",
+      "lead": "We deliver across Egypt, priced by governorate.",
+      "blocks": [
+        {
+          "h": "After you order",
+          "p": "Your order starts as pending. We call to confirm it, then it is shipped."
+        },
+        {
+          "h": "Order updates",
+          "p": "Follow the status in My orders. We may also message you on WhatsApp about your order."
+        },
+        {
+          "h": "Delivery fees",
+          "p": "The fee for your governorate is added at checkout. Current prices are listed below."
+        }
+      ]
+    },
+    "returns": {
+      "title": "Returns & refunds",
+      "lead": "What happens if something is not right.",
+      "blocks": [
+        {
+          "h": "Warranty",
+          "p": "If the stitching or fabric fails under normal wear, we replace the piece."
+        },
+        {
+          "h": "Cancelling",
+          "p": "Pending orders can be cancelled from My orders. Nothing is charged because you pay on delivery."
+        },
+        {
+          "h": "Returns and exchanges",
+          "p": "Contact us with your order number before sending anything back, and we will confirm the options for your order."
+        },
+        {
+          "h": "Refunds",
+          "p": "If a refund is agreed, we will arrange the method with you directly."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "lead": "What this store keeps, and why.",
+      "blocks": [
+        {
+          "h": "Account details",
+          "p": "Your name, email, optional mobile number and a scrambled (hashed) form of your password."
+        },
+        {
+          "h": "Order details",
+          "p": "The name, mobile number, address and items on each order, used to deliver it and to keep your order history."
+        },
+        {
+          "h": "Messages",
+          "p": "Order status messages may be sent to the mobile number on your order through WhatsApp."
+        },
+        {
+          "h": "Stored on your device",
+          "p": "Your cart, wishlist, recently viewed pieces, saved addresses and theme choice are kept in your browser. Signing in uses a session cookie."
+        },
+        {
+          "h": "Your requests",
+          "p": "To correct or delete your data, contact us."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & conditions",
+      "lead": "The basics of ordering from this store.",
+      "blocks": [
+        {
+          "h": "Prices",
+          "p": "All prices are in Egyptian pounds. Delivery is added at checkout."
+        },
+        {
+          "h": "Availability",
+          "p": "Stock is reserved when your order is placed. If a piece is no longer available, the order is not accepted."
+        },
+        {
+          "h": "Payment",
+          "p": "Payment is cash on delivery."
+        },
+        {
+          "h": "Order confirmation",
+          "p": "We may contact you to confirm an order and may cancel orders we cannot confirm."
+        },
+        {
+          "h": "Your account",
+          "p": "Keep your password private and your details accurate."
+        }
+      ]
+    }
+  },
+  "errors": {
+    "badLogin": "Incorrect email or password.",
+    "emailTaken": "This email is already registered. Sign in instead.",
+    "cancelOnlyPending": "Only pending orders can be cancelled. Please contact us.",
+    "badTransition": "An order can't move from “{from}” to “{to}”.",
+    "paymentUnavailable": "This payment method isn't available yet.",
+    "noShipping": "We don't ship to {gov} yet.",
+    "cartEmpty": "Your cart is empty.",
+    "itemUnavailable": "An item in your cart is no longer available.",
+    "onlyLeft": "Only {n} left in stock.",
+    "notEnoughStock": "Not enough stock for {name} ({size} / {color}).",
+    "imageMissing": "Choose an image to upload.",
+    "imageTooLarge": "The image is larger than 5 MB.",
+    "imageType": "Only JPG, PNG or WebP images are allowed.",
+    "duplicate": "Something with these details already exists.",
+    "slug": "Slug must use lowercase letters, numbers and dashes.",
+    "phone": "Enter an Egyptian mobile number, e.g. 01012345678.",
+    "notFound": "We couldn't find that.",
+    "related": "A linked item no longer exists.",
+    "invalid": "Please check your details and try again.",
+    "session": "Your session has ended. Please sign in again.",
+    "forbidden": "You don't have access to this.",
+    "tooMany": "Too many attempts. Please wait a moment.",
+    "server": "Something went wrong on our side. Please try again shortly.",
+    "offline": "We couldn't connect. Check your internet and try again."
+  },
+  "meta": {
+    "title": "3Riq. Quality. Defined.",
+    "description": "Premium Egyptian cotton hoodies and sweatpants. Cash on delivery across Egypt."
+  },
+  "colorNames": {
+    "Black": "Black",
+    "Charcoal": "Charcoal",
+    "Sand": "Sand",
+    "Olive": "Olive",
+    "White": "White",
+    "Grey": "Grey",
+    "Gray": "Gray",
+    "Navy": "Navy",
+    "Beige": "Beige",
+    "Brown": "Brown",
+    "Cream": "Cream",
+    "Khaki": "Khaki",
+    "Burgundy": "Burgundy",
+    "Green": "Green",
+    "Blue": "Blue",
+    "Red": "Red"
+  }
+}

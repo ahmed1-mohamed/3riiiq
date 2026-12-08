@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+dist/
+dist-seed/
+coverage/
+*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Secrets: only the *.env.example files are committed
+.env
+.env*.local
+*.pem
+
+# Uploaded product photos (a Docker volume in production)
+backend/uploads/
+backend/uploads-test/
+
+# Logs and OS / editor files
+npm-debug.log*
+.DS_Store
+.vercel
